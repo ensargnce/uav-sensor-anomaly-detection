@@ -63,9 +63,3 @@ uav-sensor-anomaly-detection/
 3. Run the notebooks inside `notebooks/`:
    - To retrain from the preprocessed data, open `notebooks/02_lstm_autoencoder_training.ipynb`.
    - If you also download the raw ALFA CSVs into `data/ALFA/`, you can re-run `notebooks/01_data_preparation_eda.ipynb` to rebuild the processed files from scratch.
-
-## What I Learned
-
-- Turning 2D flight logs into 3D time-series tensors `(samples, time_steps, features)` for LSTM networks.
-- How important timestamp alignment and sensor fusion are when working with real multi-rate hardware logs.
-- Why unsupervised reconstruction models (like autoencoders) are practical for safety-critical systems where labeled failures are rare.
